@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "domain": "Circuit Theory",
+    "question": "Why does a capacitor block DC but pass AC?",
+    "answer": "A capacitor stores charge on its plates. With DC, once fully charged, no current flows — the capacitor acts as an open circuit. With AC, the voltage alternates continuously, so the capacitor charges and discharges repeatedly, allowing current to flow. The higher the frequency, the more easily current passes — this is described by the capacitive reactance formula Xc = 1/(2πfC).",
+    "tags": ["capacitor", "DC", "AC", "reactance"]
+  },
+  {
+    "id": 2,
+    "domain": "Circuit Theory",
+    "question": "What is impedance and how does it differ from resistance?",
+    "answer": "Resistance opposes current in DC circuits and dissipates energy as heat. Impedance is the generalised opposition to current in AC circuits, combining resistance (R) and reactance (X) from capacitors and inductors. Impedance is complex: Z = R + jX. Unlike resistance, reactance stores and releases energy rather than dissipating it.",
+    "tags": ["impedance", "resistance", "reactance", "AC"]
+  },
+  {
+    "id": 3,
+    "domain": "Circuit Theory",
+    "question": "What is impedance matching and why does it matter?",
+    "answer": "Impedance matching ensures the source impedance equals the load impedance (Zs = ZL). When matched, maximum power transfers from source to load. A mismatch causes reflections — part of the signal bounces back toward the source. This is critical in RF circuits, transmission lines, and audio systems. Mismatched lines create standing waves, reducing efficiency.",
+    "tags": ["impedance matching", "power transfer", "reflection", "RF"]
+  },
+  {
+    "id": 4,
+    "domain": "Circuit Theory",
+    "question": "What is the difference between Thevenin and Norton equivalent circuits?",
+    "answer": "Both are simplification methods for linear circuits. Thevenin replaces a complex circuit with a voltage source (Vth) in series with a resistance (Rth). Norton replaces it with a current source (IN) in parallel with the same resistance. They are interconvertible: Vth = IN × Rth. Thevenin is preferred when the load is in series; Norton when in parallel.",
+    "tags": ["Thevenin", "Norton", "equivalent circuit", "simplification"]
+  },
+  {
+    "id": 5,
+    "domain": "Circuit Theory",
+    "question": "Why does an inductor oppose changes in current?",
+    "answer": "An inductor stores energy in a magnetic field created by current flowing through it. By Faraday's law, any change in current changes the magnetic flux, inducing a back-EMF that opposes the change. This is described by V = L(dI/dt). The faster the current tries to change, the larger the opposing voltage — making inductors useful for filtering and energy storage in switching circuits.",
+    "tags": ["inductor", "back-EMF", "Faraday", "current"]
+  },
+  {
+    "id": 6,
+    "domain": "Semiconductor Physics",
+    "question": "What is a p-n junction and how does it create a diode?",
+    "answer": "A p-n junction forms when p-type (hole-rich) and n-type (electron-rich) semiconductor materials are joined. Electrons diffuse from n to p, holes from p to n, creating a depletion region with a built-in electric field. In forward bias, this field is overcome and current flows. In reverse bias, the depletion region widens and current is blocked — creating the rectifying behaviour of a diode.",
+    "tags": ["p-n junction", "diode", "depletion region", "semiconductor"]
+  },
+  {
+    "id": 7,
+    "domain": "Semiconductor Physics",
+    "question": "What is the difference between intrinsic and extrinsic semiconductors?",
+    "answer": "Intrinsic semiconductors are pure materials like silicon or germanium. Their conductivity depends only on temperature — thermal energy creates electron-hole pairs. Extrinsic semiconductors are doped with impurities: n-type adds donor atoms (extra electrons), p-type adds acceptor atoms (extra holes). Doping dramatically increases conductivity and is how transistors and diodes are engineered.",
+    "tags": ["intrinsic", "extrinsic", "doping", "silicon"]
+  },
+  {
+    "id": 8,
+    "domain": "Semiconductor Physics",
+    "question": "How does a transistor work as an amplifier?",
+    "answer": "In a BJT, a small base current controls a much larger collector current — the ratio is the current gain β (hFE). A small input signal at the base modulates the base-emitter junction, causing a proportionally amplified signal at the collector. The transistor is biased in the active region where this linear relationship holds. Energy for amplification comes from the supply voltage, not the input signal.",
+    "tags": ["BJT", "transistor", "amplifier", "current gain"]
+  },
+  {
+    "id": 9,
+    "domain": "Semiconductor Physics",
+    "question": "What is the difference between BJT and MOSFET?",
+    "answer": "A BJT (Bipolar Junction Transistor) is current-controlled — a base current drives a larger collector current. A MOSFET is voltage-controlled — a gate voltage creates an electric field that controls channel conductivity, drawing virtually no gate current. MOSFETs are preferred in digital circuits for their low power consumption and high switching speed. BJTs are still used in high-frequency analog and power applications.",
+    "tags": ["BJT", "MOSFET", "transistor", "comparison"]
+  },
+  {
+    "id": 10,
+    "domain": "Optics & Waves",
+    "question": "What is the difference between constructive and destructive interference?",
+    "answer": "When two waves meet, their amplitudes superpose. Constructive interference occurs when waves are in phase (phase difference = 0, 2π, 4π...) — amplitudes add, increasing intensity. Destructive interference occurs when waves are out of phase (phase difference = π, 3π...) — amplitudes cancel, reducing intensity. This principle underlies diffraction gratings, anti-reflection coatings, and interferometers.",
+    "tags": ["interference", "superposition", "phase", "waves"]
+  },
+  {
+    "id": 11,
+    "domain": "Optics & Waves",
+    "question": "What is total internal reflection and when does it occur?",
+    "answer": "Total internal reflection occurs when light travels from a denser medium to a less dense medium at an angle greater than the critical angle. At the critical angle, the refracted ray travels along the boundary. Beyond it, no refraction occurs — all light reflects internally. The critical angle θc = arcsin(n2/n1). This is the principle behind optical fibres: light is guided by repeated total internal reflection.",
+    "tags": ["total internal reflection", "critical angle", "optical fibre", "Snell's law"]
+  },
+  {
+    "id": 12,
+    "domain": "Optics & Waves",
+    "question": "What is the difference between coherent and incoherent light?",
+    "answer": "Coherent light has a fixed phase relationship between photons — all waves are in step. Lasers produce coherent light. Incoherent light has random phase relationships — like a light bulb or the sun. Coherence is essential for interference patterns: incoherent sources wash out fringes because phase differences fluctuate randomly. Spatial coherence refers to phase consistency across the wavefront; temporal coherence to phase consistency over time.",
+    "tags": ["coherence", "laser", "interference", "light"]
+  },
+  {
+    "id": 13,
+    "domain": "Electromagnetism",
+    "question": "What is Gauss's law and what does it tell us?",
+    "answer": "Gauss's law states that the total electric flux through any closed surface equals the enclosed charge divided by permittivity: ∮E·dA = Q/ε₀. It tells us that electric field lines originate from positive charges and terminate on negative charges. It is most useful for finding electric fields in symmetric configurations (spheres, cylinders, planes) where it reduces complex integrals to simple algebra.",
+    "tags": ["Gauss's law", "electric flux", "electric field", "Maxwell"]
+  },
+  {
+    "id": 14,
+    "domain": "Electromagnetism",
+    "question": "What is the skin effect in conductors?",
+    "answer": "At high frequencies, AC current tends to flow near the surface of a conductor rather than through its bulk. This is the skin effect. It occurs because the time-varying magnetic field induces eddy currents that oppose current flow in the interior. The skin depth δ = √(2ρ/ωμ) decreases with increasing frequency. At RF and microwave frequencies, the effective cross-section is very small, increasing resistance significantly.",
+    "tags": ["skin effect", "AC", "RF", "conductor"]
+  },
+  {
+    "id": 15,
+    "domain": "Electromagnetism",
+    "question": "What is electromagnetic shielding and how does it work?",
+    "answer": "EM shielding uses a conductive enclosure (Faraday cage) to block external electric and magnetic fields. For electric fields, free charges in the conductor redistribute to cancel the internal field. For magnetic fields, induced eddy currents oppose the penetrating field. Shielding effectiveness depends on material conductivity, thickness relative to skin depth, and frequency. Used in sensitive instruments, PCBs, and MRI rooms.",
+    "tags": ["shielding", "Faraday cage", "EMI", "eddy currents"]
+  },
+  {
+    "id": 16,
+    "domain": "Digital Electronics",
+    "question": "What is the difference between combinational and sequential logic?",
+    "answer": "Combinational logic outputs depend only on current inputs — no memory. Examples: AND, OR, NOT gates, adders, multiplexers. Sequential logic outputs depend on both current inputs and past states — it has memory. Examples: flip-flops, registers, counters. Sequential circuits use a clock signal to synchronise state changes. All computers are built from combinations of both types.",
+    "tags": ["combinational", "sequential", "logic", "flip-flop"]
+  },
+  {
+    "id": 17,
+    "domain": "Digital Electronics",
+    "question": "What is the purpose of a flip-flop in digital circuits?",
+    "answer": "A flip-flop is a bistable memory element — it can hold one bit of information (0 or 1) indefinitely until triggered to change. It forms the basic unit of registers, counters, and memory. The D flip-flop captures the input value at the clock edge. The SR flip-flop has Set and Reset inputs. Flip-flops are the building blocks of synchronous sequential logic — all state in a processor is stored in flip-flops or memory arrays.",
+    "tags": ["flip-flop", "memory", "register", "clock"]
+  },
+  {
+    "id": 18,
+    "domain": "Digital Electronics",
+    "question": "What is propagation delay and why does it limit clock speed?",
+    "answer": "Propagation delay is the time it takes for a signal change at the input of a logic gate to produce a change at its output. In a sequential circuit, the clock period must be longer than the longest combinational path between flip-flops (the critical path), plus setup and hold times. If the clock is too fast, signals don't settle before the next clock edge — causing incorrect data capture. Reducing propagation delay is central to processor speed improvement.",
+    "tags": ["propagation delay", "critical path", "clock speed", "timing"]
+  },
+  {
+    "id": 19,
+    "domain": "Measurement & Signals",
+    "question": "What is the difference between accuracy and precision in measurement?",
+    "answer": "Accuracy is how close a measurement is to the true value — it measures systematic error. Precision is how repeatable measurements are — it measures random error (spread). A precise but inaccurate instrument gives consistent but wrong results (e.g., a biased scale). An accurate but imprecise instrument gives scattered results around the correct value. Good measurement requires both. Calibration improves accuracy; averaging improves precision.",
+    "tags": ["accuracy", "precision", "measurement", "error"]
+  },
+  {
+    "id": 20,
+    "domain": "Measurement & Signals",
+    "question": "What is aliasing in signal sampling?",
+    "answer": "Aliasing occurs when a signal is sampled at a rate lower than twice its highest frequency component (violating the Nyquist theorem). The undersampled high-frequency components appear as false low-frequency signals — aliases. For example, a 1.3 kHz tone sampled at 1 kHz appears as a 300 Hz tone. Anti-aliasing filters remove frequencies above half the sample rate before sampling to prevent this.",
+    "tags": ["aliasing", "Nyquist", "sampling", "signal processing"]
+  },
+  {
+    "id": 21,
+    "domain": "Measurement & Signals",
+    "question": "What is a Fourier Transform and what is it used for?",
+    "answer": "The Fourier Transform decomposes a time-domain signal into its frequency components — showing which frequencies are present and at what amplitude and phase. It converts f(t) → F(ω). The inverse transform converts back. Used extensively in signal processing, spectroscopy, image compression (JPEG), audio analysis, and solving differential equations. The FFT (Fast Fourier Transform) is the computationally efficient algorithm used in practice.",
+    "tags": ["Fourier Transform", "frequency domain", "FFT", "signal processing"]
+  },
+  {
+    "id": 22,
+    "domain": "Power Electronics",
+    "question": "What is the difference between a half-wave and full-wave rectifier?",
+    "answer": "A half-wave rectifier uses one diode to pass only positive half-cycles of AC, blocking negative half-cycles. Output is pulsating DC with large ripple and low efficiency (~40.6%). A full-wave rectifier uses four diodes (bridge) or a centre-tap configuration to utilise both half-cycles, doubling the output frequency and reducing ripple. Efficiency is ~81.2%. Full-wave is standard in power supplies; half-wave is only used in simple, low-power applications.",
+    "tags": ["rectifier", "diode", "AC to DC", "power supply"]
+  },
+  {
+    "id": 23,
+    "domain": "Power Electronics",
+    "question": "What is a voltage regulator and why is it needed?",
+    "answer": "A voltage regulator maintains a stable output voltage despite variations in input voltage or load current. Raw rectified DC has significant ripple and varies with load. Regulators eliminate this: linear regulators (e.g., 7805) dissipate excess voltage as heat — simple but inefficient. Switching regulators (buck, boost, buck-boost) switch rapidly to transfer energy efficiently — used in most modern devices. Without regulation, circuit performance degrades and components may be damaged.",
+    "tags": ["voltage regulator", "linear", "switching", "power supply"]
+  },
+  {
+    "id": 24,
+    "domain": "Simulation Concepts",
+    "question": "What is SPICE simulation and what can it predict?",
+    "answer": "SPICE (Simulation Program with Integrated Circuit Emphasis) is the standard framework for electronic circuit simulation. It solves Kirchhoff's laws numerically across a netlist of components. It can predict: DC operating points, transient response (time-domain behaviour), AC frequency response, noise, and temperature effects. Proteus, LTspice, and Multisim are SPICE-based tools. Simulation catches design errors before fabrication, saving time and cost.",
+    "tags": ["SPICE", "simulation", "Proteus", "circuit analysis"]
+  },
+  {
+    "id": 25,
+    "domain": "Simulation Concepts",
+    "question": "What is the difference between transient and AC analysis in circuit simulation?",
+    "answer": "Transient analysis computes circuit behaviour over time in response to time-varying inputs — useful for studying switching behaviour, pulse response, and oscillations. It solves differential equations numerically at each timestep. AC analysis (small-signal frequency analysis) linearises the circuit around a DC operating point and sweeps frequency to find gain and phase response. AC analysis is faster but only valid for small signals around a bias point. Transient is more general but computationally heavier.",
+    "tags": ["transient analysis", "AC analysis", "frequency response", "simulation"]
+  }
+]
